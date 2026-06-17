@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luis Beltrán Paredes Encinas | Portafolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+
+}
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:-300px;
+left:-300px;
+
+width:700px;
+height:700px;
+
+background:#2563eb33;
+
+filter:blur(160px);
+
+border-radius:50%;
+
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+bottom:-300px;
+right:-300px;
+
+width:700px;
+height:700px;
+
+background:#7c3aed33;
+
+filter:blur(170px);
+
+border-radius:50%;
+
+z-index:-2;
+
+}
+
+/*======================*/
+
+nav{
+
+position:fixed;
+
+width:100%;
+
+padding:18px 9%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(8,12,25,.55);
+
+backdrop-filter:blur(16px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:28px;
+
+font-weight:800;
+
+color:#60a5fa;
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:35px;
+
+list-style:none;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:500;
+
+transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+color:#60a5fa;
+
+}
+
+/*======================*/
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:120px 9%;
+
+gap:70px;
+
+flex-wrap:wrap;
+
+}
+
+.left{
+
+flex:1;
+
+min-width:320px;
+
+}
+
+.badge{
+
+display:inline-block;
+
+padding:8px 18px;
+
+background:#1d4ed8;
+
+border-radius:30px;
+
+margin-bottom:25px;
+
+font-size:14px;
+
+}
+
+.left h1{
+
+font-size:68px;
+
+line-height:1.1;
+
+margin-bottom:20px;
+
+}
+
+.left h1 span{
+
+color:#60a5fa;
+
+}
+
+.left p{
+
+font-size:18px;
+
+line-height:1.9;
+
+color:#d4d7df;
+
+max-width:680px;
+
+}
+
+.buttons{
+
+margin-top:40px;
+
+display:flex;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:15px 32px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.btn-primary{
+
+background:#2563eb;
+
+color:white;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-5px);
+
+}
+
+.btn-outline{
+
+border:2px solid #2563eb;
+
+color:white;
+
+}
+
+.btn-outline:hover{
+
+background:#2563eb;
+
+}
+
+.right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+min-width:300px;
+
+}
+
+.right img{
+
+width:360px;
+
+height:360px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:6px solid #3b82f6;
+
+box-shadow:0 0 50px #2563eb66;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/*======================*/
+
+.stats{
+
+padding:20px 9% 90px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.box{
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+padding:35px;
+
+border-radius:22px;
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.box:hover{
+
+transform:translateY(-8px);
+
+}
+
+.box h2{
+
+font-size:42px;
+
+color:#60a5fa;
+
+margin-bottom:8px;
+
+}
+
+.box p{
+
+color:#cfd4dd;
+
+}
+
+/*======================*/
+
+section{
+
+padding:100px 9%;
+
+}
+
+.title{
+
+font-size:42px;
+
+margin-bottom:60px;
+
+text-align:center;
+
+}
+
+.title span{
+
+color:#60a5fa;
+
+}
+
+.about{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.about-card{
+
+background:rgba(255,255,255,.04);
+
+padding:40px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.about-card p{
+
+line-height:2;
+
+color:#d4d7df;
+
+font-size:17px;
+
+}
+
+.skills{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:22px;
+
+margin-top:50px;
+
+}
+
+.skill{
+
+padding:22px;
+
+background:#111827;
+
+border-radius:18px;
+
+text-align:center;
+
+font-weight:600;
+
+font-size:19px;
+
+transition:.35s;
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.skill:hover{
+
+background:#2563eb;
+
+transform:scale(1.05);
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+.left h1{
+
+font-size:48px;
+
+}
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+.right img{
+
+width:260px;
+
+height:260px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Luis Beltrán
+</div>
+
+<ul>
+
+<li><a href="#inicio">Inicio</a></li>
+
+<li><a href="#sobre">Sobre mí</a></li>
+
+<li><a href="#habilidades">Habilidades</a></li>
+
+<li><a href="#proyectos">Proyectos</a></li>
+
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero" id="inicio">
+
+<div class="left">
+
+<div class="badge">
+🚀 Portafolio Profesional
+</div>
+
+<h1>
+
+Luis Beltrán
+
+<span>
+
+Paredes Encinas
+
+</span>
+
+</h1>
+
+<p>
+
+Estudiante de Ingeniería Estadística e Informática apasionado por la Ciencia de Datos,
+Inteligencia Artificial, Econometría, Machine Learning y Desarrollo de Software.
+Mi objetivo es transformar datos en soluciones útiles mediante modelos estadísticos
+y programación con Python, R y C++.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn btn-primary" href="#proyectos">
+
+Ver proyectos
+
+</a>
+
+<a class="btn btn-outline" href="cv.pdf">
+
+Descargar CV
+
+</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<img src="foto.jpg"
+onerror="this.src='https://ui-avatars.com/api/?name=Luis+Beltran+Paredes&background=2563eb&color=ffffff&size=512';">
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="box">
+
+<h2>5+</h2>
+
+<p>Proyectos desarrollados</p>
+
+</div>
+
+<div class="box">
+
+<h2>Python</h2>
+
+<p>Análisis y automatización</p>
+
+</div>
+
+<div class="box">
+
+<h2>SARIMA</h2>
+
+<p>Pronóstico de series de tiempo</p>
+
+</div>
+
+<div class="box">
+
+<h2>IA</h2>
+
+<p>Machine Learning y Estadística</p>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="title">
+
+Sobre <span>mí</span>
+
+</h2>
+
+<div class="about">
+
+<div class="about-card">
+
+<p>
+
+Soy estudiante de Ingeniería Estadística e Informática con interés en análisis de datos,
+modelado predictivo y desarrollo de soluciones tecnológicas. He trabajado en proyectos
+de investigación utilizando modelos SARIMA, ARCH/GARCH, regresión lineal, clustering y
+otras técnicas estadísticas para abordar problemas reales.
+
+</p>
+
+</div>
+
+<div class="about-card">
+
+<p>
+
+Tengo experiencia utilizando Python, R, C++, EViews, SPSS y Minitab para análisis
+estadístico, series de tiempo y aprendizaje automático. Busco seguir fortaleciendo
+mis conocimientos en ciencia de datos e inteligencia artificial aplicada.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<h2 class="title">
+
+Mis <span>Habilidades</span>
+
+</h2>
+
+<div class="skills">
+
+<div class="skill">🐍 Python</div>
+
+<div class="skill">📊 R</div>
+
+<div class="skill">💻 C++</div>
+
+<div class="skill">📈 EViews</div>
+
+<div class="skill">📉 SPSS</div>
+
+<div class="skill">📚 Minitab</div>
+
+<div class="skill">🤖 Machine Learning</div>
+
+<div class="skill">📅 Series de Tiempo</div>
+
+<div class="skill">🧠 Inteligencia Artificial</div>
+
+<div class="skill">📐 Econometría</div>
+
+<div class="skill">🌐 HTML / CSS</div>
+
+<div class="skill">⚡ JavaScript</div>
+
+</div>
+
+</section>
+<!-- ================= PROYECTOS ================= -->
+
+<section id="proyectos">
+
+<h2 class="title">
+
+Mis <span>Proyectos</span>
+
+</h2>
+
+<div class="skills">
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+📈 Predicción de Criminalidad con SARIMA
+</h3>
+
+<p>
+Desarrollo de un modelo SARIMA para analizar y pronosticar la evolución de la
+criminalidad utilizando la metodología Box-Jenkins, incorporando variables de
+intervención y validación estadística.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+📊 Modelos ARCH / GARCH
+</h3>
+
+<p>
+Comparación de modelos de volatilidad para estudiar la variabilidad de series
+temporales mediante criterios AIC, BIC y diagnóstico de residuos.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+💻 Regresión Lineal en C++
+</h3>
+
+<p>
+Implementación desde cero del método matricial para regresión lineal, cálculo
+de parámetros, coeficiente de determinación y generación automática de gráficos.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+🤖 Clustering y PCA
+</h3>
+
+<p>
+Aplicación de algoritmos K-Means y Análisis de Componentes Principales para
+segmentación de datos y reducción de dimensionalidad en Python.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+📚 Modelos Lineales Mixtos
+</h3>
+
+<p>
+Investigación sobre durabilidad de machones en infraestructuras civiles mediante
+modelos lineales mixtos e interpretación de resultados estadísticos.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="font-size:26px;margin-bottom:15px;color:#60a5fa;">
+🐍 Aplicaciones en Python
+</h3>
+
+<p>
+Desarrollo de herramientas interactivas para estadística, simulaciones y análisis
+de datos utilizando interfaces gráficas y visualizaciones dinámicas.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= EDUCACIÓN ================= -->
+
+<section id="educacion">
+
+<h2 class="title">
+
+Formación <span>Académica</span>
+
+</h2>
+
+<div class="about">
+
+<div class="about-card">
+
+<h3 style="color:#60a5fa;margin-bottom:15px;">
+🎓 Ingeniería Estadística e Informática
+</h3>
+
+<p>
+
+Universidad Nacional del Altiplano – Puno
+
+<br><br>
+
+Formación enfocada en estadística aplicada, ciencia de datos,
+aprendizaje automático, inteligencia artificial, econometría,
+series de tiempo y desarrollo de software.
+
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="color:#60a5fa;margin-bottom:15px;">
+📖 Áreas de especialización
+</h3>
+
+<p>
+
+• Ciencia de Datos
+
+<br>
+
+• Machine Learning
+
+<br>
+
+• Econometría
+
+<br>
+
+• Series de Tiempo
+
+<br>
+
+• Modelos SARIMA
+
+<br>
+
+• Modelos ARCH/GARCH
+
+<br>
+
+• Programación Científica
+
+<br>
+
+• Inteligencia Artificial
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACTO ================= -->
+
+<section id="contacto">
+
+<h2 class="title">
+
+Contácta<span>me</span>
+
+</h2>
+
+<div class="about">
+
+<div class="about-card">
+
+<h3 style="margin-bottom:20px;color:#60a5fa;">
+
+📧 Información
+
+</h3>
+
+<p>
+
+<strong>Nombre:</strong>
+
+Luis Beltrán Paredes Encinas
+
+<br><br>
+
+<strong>Email:</strong>
+
+paredesencinasluisbeltran@gmail.com
+
+<br><br>
+
+<strong>Teléfono:</strong>
+
+927 621 010
+
+<br><br>
+
+<strong>Universidad:</strong>
+
+Universidad Nacional del Altiplano
+
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3 style="margin-bottom:20px;color:#60a5fa;">
+
+🚀 Objetivo Profesional
+
+</h3>
+
+<p>
+
+Busco participar en proyectos relacionados con Ciencia de Datos,
+Inteligencia Artificial, análisis estadístico, desarrollo de software
+y modelado predictivo, aportando soluciones innovadoras basadas
+en evidencia y programación.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer
+style="padding:40px;text-align:center;border-top:1px solid rgba(255,255,255,.08);color:#cfd4dd;">
+
+© 2026 Luis Beltrán Paredes Encinas
+
+<br><br>
+
+Diseñado con HTML, CSS y JavaScript.
+
+</footer>
+
+<script>
+
+window.addEventListener("scroll",()=>{
+
+const nav=document.querySelector("nav");
+
+if(window.scrollY>40){
+
+nav.style.background="rgba(5,8,20,.92)";
+
+}else{
+
+nav.style.background="rgba(8,12,25,.55)";
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
